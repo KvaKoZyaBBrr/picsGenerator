@@ -1,0 +1,14 @@
+{
+    "width":1920,
+    "heigh":1080,
+    "name":"outFile",
+    "wallColor":"#272b33",
+    "codeColor":"#ffffff",
+    "words":["Минимализм", 
+        "Краткость - сестра таланта", 
+        "Зачем ты это читаешь?"],
+    "percent":1,
+    "codeBorder":0,
+    "codePosition_x":1860,
+    "codePosition_y":10
+}
